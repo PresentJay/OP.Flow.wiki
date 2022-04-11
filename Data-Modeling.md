@@ -119,3 +119,13 @@
 
 ---
 
+[ISSUE]
+FeatureProposal
+Question
+BugReport
+
+[Topic]
+GrandPurpose
+Urgent
+
+
