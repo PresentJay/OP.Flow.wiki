@@ -7,6 +7,6 @@ Welcome to the OP-Flow wiki!
 
 ## [UI/UX 설계](https://github.com/PresentJay/OP-Flow/wiki/UI-UX-usecase)
 
-## [에러/해결 기록](https://github.com/PresentJay/OP.Flow/wiki/Error-Handling-List)
+## [에러/해결 기록](https://github.com/PresentJay/OP.Flow/wiki/Trouble-Shooting-List)
 
 ***
