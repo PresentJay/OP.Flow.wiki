@@ -10,3 +10,9 @@
 > [Solve] https://django-secret-key-generator.netlify.app/ 에서 재발급
 
 > [Why?] 원래 django-admin으로 추출한 key값은 위험함. 
+
+* [x] `No module named psycopg2`
+
+> [solve] `requirements.txt`에 `psycopg2-binary` 추가
+
+> [Why?] psycopg2만 추가하면 metadata generating error 발생함
