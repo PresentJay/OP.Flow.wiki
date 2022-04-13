@@ -1,24 +1,22 @@
 # `UI/UX 절대 원칙`
 
-## `무조건 쉬울 것`
+### `무조건 쉬울 것`
 
 > 핵심 시나리오는 설명서 없이도 동작할 수 있도록
 
-***
-
-## `당장 효율적일 것`
+### `당장 효율적일 것`
 
 > 당장 그 순간보다 더 효율적인 시나리오가 가능하도록 UX 구성
 
 ---
 
-`PREREQUISITE` : 각 `CASE`에 대한 전제조건
+## `PREREQUISITE` : 각 `CASE`에 대한 전제조건
 1. `Administrator` Role을 가진 `User`(이하 `Admin`)를 생성한다.
 2. `Admin`은 `Guest`의 가입요청 및 각종 변경 요청을 승인/거절하며, 정보를 변경할 수 있다.
 
 ---
 
-`CASE 1` : 회원가입 및 유저정보 관리
+## `CASE 1` : 회원가입 및 유저정보 관리
 
 1. `Guest`가 회원가입을 신청하면, `Admin`에게 요청이 발생하며, 동의 시 `User`가 된다.
 2. `User`는 id/password 입력으로 login을 진행할 수 있으며, login에 성공 시 인증상태가 되고, 관련 리소스에 대해 인가받을 수 있다.
@@ -34,14 +32,14 @@
 
 ---
 
-`CASE 2` : `User`가 쉽게 획득할 수 있는 정보
+## `CASE 2` : `User`가 쉽게 획득할 수 있는 정보
 
 1. `User`는 자신이 연관된 task에 대해 과거/현재/미래의 task 정보를 timeline형식 등으로 확인할 수 있다.
 2. `User`는 예정된, 진행중인 `Meeting` 정보를 확인할 수 있다.
 
 ---
 
-`CASE 3` : `User`가 `Meeting`을 생성하고자 하는 경우
+## `CASE 3` : `User`가 `Meeting`을 생성하고자 하는 경우
 
 1. `User`는 `MeetingPlan`을 생성할 수 있다.
   * `MeetingPlan`은 `Meeting`을 발생시키는 객체이다.
